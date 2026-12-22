@@ -1,0 +1,515 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kate Scott Content Showcase</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Figtree:wght@400;500;600&family=Mrs+Saint+Delafield&display=swap">
+<style>
+/* Layout: an editorial lookbook. Asymmetric portrait hero, a charcoal proof band, a 9:16 reel wall you can filter, receipts, a rate card, then a quiet contact close. */
+:root{
+  /* Kate's existing palette, kept from her Canva site */
+  --linen:#ebe6e4;   /* page ground */
+  --sand:#e8ddd1;    /* soft panels */
+  --taupe:#bfb5b1;   /* rules, chips */
+  --clay:#b8a998;    /* warm accent */
+  --stone:#6b6464;   /* muted text (her #7b7474, deepened for legibility) */
+  --ink:#2e2e2e;     /* text + dark bands */
+  --paper:#f6f3f1;
+
+  --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  --body:"Figtree","Helvetica Neue",Arial,sans-serif;
+  --script:"Mrs Saint Delafield","Snell Roundhand",cursive;
+
+  --gutter:clamp(16px,5vw,64px);
+  --max:1180px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--linen);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+[id]{scroll-margin-top:72px}
+
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--stone)}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.05}
+h2{font-size:clamp(34px,5vw,56px)}
+h2 em,h1 em{font-style:italic}
+p{margin:0}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.btn-dark{background:var(--ink);color:var(--linen)}
+.btn-dark:hover{background:#000;transform:translateY(-1px)}
+.btn-line{border:1px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--linen)}
+.btn-light{background:var(--linen);color:var(--ink)}
+.btn-light:hover{background:#fff}
+
+/* Nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:rgba(235,230,228,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(46,46,46,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{font-family:var(--display);font-size:22px;letter-spacing:.14em;text-decoration:none;white-space:nowrap}
+.nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.nav ul a{text-decoration:none;color:var(--stone)}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{padding:10px 18px;font-size:12px;white-space:nowrap}
+@media (max-width:900px){.nav ul{display:none}}
+
+/* Hero */
+.hero{padding-block:clamp(40px,7vw,96px) clamp(48px,7vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,80px);align-items:center}
+.hero h1{font-size:clamp(64px,11vw,148px);letter-spacing:-.01em;line-height:.9}
+.hero h1 em{display:block;color:var(--clay)}
+.hero .role{margin-top:28px;font-size:clamp(18px,2vw,22px);max-width:32ch;line-height:1.45}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.portrait{justify-self:end;width:100%;max-width:440px;margin:0;display:grid;gap:16px}
+.portrait img{width:100%;height:auto;aspect-ratio:1280/1600;object-fit:contain;border-radius:220px 220px 24px 24px}
+.portrait .tag{display:flex;align-items:baseline;gap:12px;justify-self:start}
+.portrait .tag strong{font-family:var(--display);font-size:30px;font-weight:500;line-height:1}
+.portrait .tag span{font-size:13px;color:var(--stone)}
+@media (max-width:820px){
+  .hero .wrap{grid-template-columns:1fr}
+  .portrait{justify-self:center;max-width:360px}
+}
+
+/* Proof band */
+.proof{background:var(--ink);color:var(--linen)}
+/* Same TikTok | Instagram grouping as the Results panel, on the dark band. */
+.proof .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-block:44px;text-align:center}
+.proof .plat{display:grid;gap:18px;align-content:start}
+.proof .plat + .plat{border-left:1px solid rgba(235,230,228,.2)}
+.proof .plat > .eyebrow{color:var(--clay)}
+.proof .pair{display:flex;justify-content:center;gap:clamp(24px,5vw,64px)}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(36px,4.4vw,54px);line-height:1;font-variant-numeric:lining-nums}
+.stat span{display:block;margin-top:10px;font-size:13px;color:var(--taupe);letter-spacing:.04em}
+@media (max-width:600px){.proof .wrap{grid-template-columns:1fr;row-gap:32px}.proof .plat + .plat{border-left:0;border-top:1px solid rgba(235,230,228,.2);padding-top:28px}}
+
+/* Section rhythm */
+section.block{padding-block:clamp(72px,10vw,128px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.head p{max-width:46ch;color:var(--stone)}
+
+/* Meet Kate */
+.meet .wrap{display:grid;justify-items:center;text-align:center}
+.meet .copy{justify-items:center}
+.phone{position:relative;border-radius:28px;overflow:hidden;background:var(--ink);aspect-ratio:9/16;box-shadow:0 30px 60px -20px rgba(46,46,46,.35)}
+.phone video{width:100%;height:100%;object-fit:cover}
+.meet .copy{display:grid;gap:24px;max-width:680px}
+.meet .copy p.cta{font-family:var(--display);font-size:clamp(22px,2.2vw,26px);color:var(--clay)}
+.meet h2 .sig{font-family:var(--script);font-size:1.5em;line-height:.6;color:var(--clay);font-style:normal;display:inline-block;transform:translateY(.08em)}
+.meet .copy p{font-size:18px}
+.meet .copy p.lead{font-family:var(--display);font-size:clamp(24px,2.6vw,32px);line-height:1.3}
+@media (max-width:820px){.meet .wrap{grid-template-columns:1fr}.phone{max-width:320px;margin-inline:auto}}
+
+/* Work */
+.work{background:var(--sand)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.filters button{font:inherit;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:10px 18px;border-radius:999px;border:1px solid var(--taupe);background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}
+.filters button:hover{border-color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--linen)}
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:28px 20px}
+.reel{display:grid;gap:12px;align-content:start}
+.reel .frame{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:var(--ink)}
+.reel video,.reel img{width:100%;height:100%;object-fit:cover}
+.reel img.whole{object-position:40% 50%}
+.reel img.zoom{transform:scale(1.35);transform-origin:33% 52%}
+.play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.45));border:0;cursor:pointer;color:#fff;padding:0;width:100%}
+.play span{width:58px;height:58px;border-radius:50%;background:rgba(235,230,228,.92);display:grid;place-items:center;transition:transform .2s}
+.play:hover span{transform:scale(1.08)}
+.play svg{width:18px;height:18px;margin-left:3px;fill:var(--ink)}
+.play .len{position:absolute;right:12px;bottom:12px;width:auto;height:auto;background:none;font-size:12px;font-weight:600;letter-spacing:.04em}
+.badge{position:absolute;left:12px;top:12px;z-index:1;background:var(--ink);color:var(--linen);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+.reel .cap{display:grid;gap:2px}
+.reel .cap b{font-weight:600;font-size:15px;line-height:1.35}
+.reel .cap span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--stone)}
+.reel.hide{display:none}
+.empty{color:var(--stone);font-style:italic;padding-block:24px}
+
+/* Results */
+/* Three per row; a short last row sits centered. */
+.results .grid{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(28px,4vw,48px) clamp(20px,3vw,32px)}
+.results .grid .receipt{flex:0 1 calc((100% - 2*clamp(20px,3vw,32px))/3)}
+@media (max-width:1000px){.results .grid .receipt{flex-basis:calc((100% - clamp(20px,3vw,32px))/2)}}
+.receipt{display:grid;gap:18px;align-content:start}
+.receipt .shot{background:var(--paper);border-radius:18px;padding:10px;box-shadow:0 24px 50px -28px rgba(46,46,46,.35);max-width:340px}
+.receipt .shot img{width:100%;height:auto;border-radius:12px}
+.receipt b{font-family:var(--display);font-weight:400;font-size:36px;line-height:1}
+.receipt p{color:var(--stone);font-size:15px;margin-top:6px}
+/* Platform totals: one centered panel, TikTok and Instagram side by side. */
+.results .also{margin:0 auto 64px;max-width:820px;background:var(--paper);border-radius:8px;padding:clamp(28px,4vw,44px) clamp(20px,4vw,48px);display:grid;grid-template-columns:1fr 1px 1fr;gap:clamp(20px,4vw,48px);text-align:center}
+.results .also .rule{background:var(--taupe)}
+.results .also .platform{display:grid;gap:20px;align-content:start}
+.results .also .platform > .eyebrow{color:var(--clay)}
+.results .also .nums{display:flex;justify-content:center;gap:clamp(24px,4vw,48px)}
+.results .also .nums div{display:grid;gap:6px}
+.results .also b{font-family:var(--display);font-weight:400;font-size:clamp(36px,4vw,48px);line-height:1;font-variant-numeric:lining-nums}
+.results .also span{font-size:13px;color:var(--stone)}
+@media (max-width:600px){.results .also{grid-template-columns:1fr}.results .also .rule{height:1px}}
+@media (max-width:600px){.results .grid .receipt{flex-basis:100%;max-width:360px}}
+
+/* Services */
+.services{background:var(--sand)}
+.services .grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--taupe)}
+.svc{padding:36px 32px 40px 0;border-right:1px solid var(--taupe);display:grid;gap:16px;align-content:start}
+.svc + .svc{padding-left:32px}
+.svc:last-child{border-right:0}
+.svc h3{font-size:30px}
+.svc ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.svc li{display:flex;gap:12px;align-items:baseline}
+.svc li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--clay);transform:translateY(-2px)}
+@media (max-width:820px){.services .grid{grid-template-columns:1fr}.svc,.svc + .svc{padding:28px 0;border-right:0;border-bottom:1px solid var(--taupe)}.svc:last-child{border-bottom:0}}
+
+/* Pricing */
+.rates{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.rate{background:var(--paper);border-radius:8px;padding:32px;display:grid;gap:20px;align-content:start}
+.rate h3{font-size:30px}
+.rate h3 small{display:block;font-family:var(--body);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--stone);margin-bottom:8px}
+.rows{display:grid}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-block:14px;border-top:1px solid rgba(191,181,177,.6)}
+.row span{font-size:17px}
+.row b{font-family:var(--display);font-weight:500;font-size:24px;font-variant-numeric:lining-nums tabular-nums}
+.bundles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.bundle{border:1px solid var(--taupe);border-radius:8px;padding:32px;display:grid;gap:10px;align-content:start;position:relative}
+.bundle .eyebrow{color:var(--stone)}
+.bundle b{font-family:var(--display);font-weight:400;font-size:52px;line-height:1;font-variant-numeric:lining-nums}
+.bundle p{font-size:17px}
+.bundle.pop{background:var(--ink);color:var(--linen);border-color:var(--ink)}
+.bundle.pop .eyebrow{color:var(--taupe)}
+.bundle .flag{position:absolute;top:-12px;right:24px;background:var(--clay);color:var(--ink);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.partner{margin-top:20px;background:var(--ink);color:var(--linen);border-radius:8px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1fr auto;gap:24px 48px;align-items:center}
+.partner h3{font-size:clamp(30px,3.6vw,44px)}
+.partner h3 em{color:var(--clay)}
+.partner p{color:var(--taupe);margin-top:10px;max-width:44ch}
+.partner .rows{min-width:280px}
+.partner .row{border-top-color:rgba(235,230,228,.18)}
+.partner .row.total b{color:var(--clay)}
+.fine{margin-top:20px;font-size:14px;color:var(--stone)}
+@media (max-width:820px){.rates,.bundles{grid-template-columns:1fr}.partner{grid-template-columns:1fr}.partner .rows{min-width:0}}
+
+/* Contact */
+.contact{background:var(--ink);color:var(--linen);overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:1fr minmax(0,380px);gap:clamp(40px,6vw,80px);align-items:center}
+.contact h2{font-size:clamp(48px,8vw,104px);line-height:.95}
+.contact h2 em{color:var(--clay)}
+.contact p{color:var(--taupe);max-width:44ch;margin-top:24px;font-size:18px}
+.contact .actions{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:36px;align-items:center}
+.contact .mail{color:var(--linen);font-size:17px;text-underline-offset:5px}
+.contact .side img{width:100%;height:auto;aspect-ratio:1280/1600;object-fit:contain;border-radius:190px 190px 24px 24px}
+.socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.socials a{display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border:1px solid rgba(235,230,228,.25);border-radius:999px;font-size:13px;text-decoration:none;color:var(--linen)}
+.socials a:hover{border-color:var(--linen)}
+.socials svg{width:15px;height:15px;fill:currentColor}
+@media (max-width:820px){.contact .wrap{grid-template-columns:1fr}.contact .side{max-width:300px}}
+
+footer{background:var(--ink);color:var(--taupe);font-size:13px;border-top:1px solid rgba(235,230,228,.12)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:24px}
+</style>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">KATE SCOTT</a>
+    <ul>
+      <li><a href="#meet">Meet Kate</a></li>
+      <li><a href="#work">Portfolio</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#services">Services</a></li>
+    </ul>
+    <a class="btn btn-dark" href="#contact">Work with me</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Content &amp; conversion strategist &middot; Influencer</p>
+      <h1>Kate <em>Scott</em></h1>
+      <p class="role">UGC and influencer content built to convert, so more viewers turn into buyers and bookings.</p>
+      <div class="meta">
+        <span class="eyebrow">East TN | Tampa Bay</span>
+        <span class="eyebrow">10 years in content</span>
+        <span class="eyebrow">Video &amp; photo</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-dark" href="#contact">Work with me</a>
+        <a class="btn btn-line" href="#work">See my work</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="img/hero.jpg" alt="Kate Scott crouching in a camel trench coat against a white studio wall" width="1280" height="1600">
+      <figcaption class="tag"><strong>26K+</strong><span>followers across TikTok &amp; Instagram</span></figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="proof" aria-label="Results at a glance">
+  <div class="wrap">
+    <div class="plat">
+      <p class="eyebrow">TikTok</p>
+      <div class="pair">
+        <div class="stat"><b>1.9M</b><span>total likes</span></div>
+        <div class="stat"><b>18.7K</b><span>followers</span></div>
+      </div>
+    </div>
+    <div class="plat">
+      <p class="eyebrow">Instagram</p>
+      <div class="pair">
+        <div class="stat"><b>244.1K</b><span>views, last 30 days</span></div>
+        <div class="stat"><b>7,439</b><span>followers</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block meet" id="meet">
+  <div class="wrap">
+    <div class="copy">
+      <p class="eyebrow">Meet Kate</p>
+      <h2>Meet <span class="sig">Kate</span></h2>
+      <p class="lead">Content that converts goes beyond aesthetics. It&rsquo;s rooted in the psychology of human behavior and what makes people take action.</p>
+      <p>I&rsquo;m Kate Scott, a content and conversion strategist, UGC creator and influencer based in Tampa Bay, Florida. For the last decade I&rsquo;ve immersed myself in content creation, social media marketing, sales strategy, and business management. What started as a creative outlet at 18 became a career built around how brands connect with consumers and turn that connection into results.</p>
+      <p>I look beyond what&rsquo;s trending or visually appealing. I consider the audience, the messaging, the storytelling, and the psychology behind what makes someone stop scrolling, build trust and make a decision. That strategy carries through everything I create, from organic social and UGC to paid ads and influencer partnerships.</p>
+      <p>I love collaborating with brands that have something worth sharing, and helping them communicate that value in a way that resonates with the people they&rsquo;re trying to reach.</p>
+      <p class="cta"><em>Let&rsquo;s turn your vision into a strategy that delivers.</em></p>
+      <a class="btn btn-dark" href="#contact">Work with me</a>
+    </div>
+  </div>
+</section>
+
+<section class="block work" id="work">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Featured work</p>
+        <h2>The <em>portfolio</em></h2>
+      </div>
+      <p><em>Welcome to the rebrand! You can find my updated aesthetic under Rebranded. Clean, elevated and built to convert.</em></p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter work">
+      <button type="button" id="f-featured" data-f="featured" aria-pressed="true">Rebranded</button>
+      <button type="button" id="f-all" data-f="all" aria-pressed="false">All</button>
+      <button type="button" id="f-ugc" data-f="ugc" aria-pressed="false">UGC</button>
+      <button type="button" id="f-ad" data-f="ad" aria-pressed="false">Ads</button>
+      <button type="button" id="f-demo" data-f="demo" aria-pressed="false">Demos</button>
+      <button type="button" id="f-vo" data-f="vo" aria-pressed="false">Voiceover</button>
+      <button type="button" id="f-clip" data-f="clip" aria-pressed="false">Storefront</button>
+      <button type="button" id="f-still" data-f="still" aria-pressed="false">Photos</button>
+    </div>
+
+    <div class="reels" id="reels"></div>
+    <p class="empty" id="empty" hidden>New work coming soon.</p>
+  </div>
+</section>
+
+<section class="block results" id="results">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Results</p>
+        <h2>The <em>receipts</em></h2>
+      </div>
+      <p>Straight from my TikTok and Instagram analytics.</p>
+    </div>
+    <div class="grid">
+      <figure class="receipt" style="margin:0">
+        <div class="shot"><img src="img/rc-hair.png" alt="TikTok analytics: 5.2M video views, 1M likes, 65K shares" loading="lazy" width="900" height="599"></div>
+        <figcaption><b>5.2M views</b><p>1M likes and 65K shares on a hair demo.</p></figcaption>
+      </figure>
+      <figure class="receipt" style="margin:0">
+        <div class="shot"><img src="img/rc-journey.png" alt="TikTok analytics: 5.7M video views, 601K likes, 46.3 second average watch time, 3.3K new followers" loading="lazy" width="900" height="599"></div>
+        <figcaption><b>5.7M views</b><p>601K likes and a 46-second average watch time.</p></figcaption>
+      </figure>
+      <figure class="receipt" style="margin:0">
+        <div class="shot"><img src="img/rc-duet.png" alt="TikTok analytics: 8.8M video views, 27K likes, 834 new followers" loading="lazy" width="900" height="599"></div>
+        <figcaption><b>8.8M views</b><p>Paid ad for the Duet dating app.</p></figcaption>
+      </figure>
+      <figure class="receipt" style="margin:0">
+        <div class="shot"><img src="img/rc-ig-108k.png" alt="Instagram reel insights: 5.6K likes, 8 comments, 682 reposts, 789 shares, 1.2K saves" loading="lazy" width="900" height="843"></div>
+        <figcaption><b>108.8K views</b><p>5.6K likes and 1.2K saves on an Instagram reel.</p></figcaption>
+      </figure>
+      <figure class="receipt" style="margin:0">
+        <div class="shot" style="width:89%"><img src="img/rc-ig2.png" alt="Instagram post insights: 1.6K likes, 70 comments, 136 shares, 2 reposts, 256 saves" loading="lazy" width="851" height="900"></div>
+        <figcaption><b>57.5K views</b><p>1.6K likes and 256 saves on an Instagram post.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="block services" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Services</p>
+        <h2>High-quality videos <em>&amp; images</em></h2>
+      </div>
+      <p>Filmed, edited and delivered ready to post.</p>
+    </div>
+
+    <div class="grid">
+      <div class="svc">
+        <h3>Niche</h3>
+        <ul>
+          <li>Beauty</li>
+          <li>Fashion</li>
+          <li>Lifestyle</li>
+          <li>Business</li>
+        </ul>
+      </div>
+      <div class="svc">
+        <h3>Content</h3>
+        <ul>
+          <li>Product unboxing</li>
+          <li>Product demonstrations</li>
+          <li>Tutorial-style videos</li>
+          <li>Vlog-style videos</li>
+          <li>Product &amp; service reviews</li>
+          <li>Still photos</li>
+        </ul>
+      </div>
+      <div class="svc">
+        <h3>Where it runs</h3>
+        <ul>
+          <li>TikTok &amp; Meta ads</li>
+          <li>Organic TikTok &amp; Instagram</li>
+          <li>Websites &amp; product pages</li>
+          <li>Email campaigns</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow" style="color:var(--taupe)">Let&rsquo;s chat</p>
+      <h2>Work <em>with me</em></h2>
+      <p>Send me an email about your brand and what you need. I&rsquo;d love to talk business and see if we&rsquo;re the right team for your marketing goals.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="mailto:collab.thekatescott@gmail.com?subject=Collab%20inquiry" target="_blank" rel="noopener">Email me</a>
+        <a class="mail" href="mailto:collab.thekatescott@gmail.com?subject=Collab%20inquiry" target="_blank" rel="noopener">collab.thekatescott@gmail.com</a>
+      </div>
+      <div class="socials" aria-label="Social profiles">
+        <a href="https://www.tiktok.com/@kate__scott" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.3 1.7 3.9 4 4.1v3.1c-1.4.1-2.7-.3-4-1.1v6.2c0 4.2-4.5 6.8-8 4.6-3.5-2.2-3-7.7 1.1-8.8.6-.2 1.2-.2 1.8-.1v3.2c-.3-.1-.6-.1-.9-.1-1.6.1-2.6 1.6-2 3.1.6 1.4 2.4 1.9 3.6.9.6-.4.9-1.1.9-1.8V3h3.5z"/></svg>@kate__scott</a>
+        <a href="https://www.instagram.com/kaitlin_alexis" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm4.9-8.9a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM12 4.1c2.6 0 2.9 0 3.9.1 2.6.1 3.800 1.4 3.9 3.9.1 1 .1 1.3.1 3.9s0 2.9-.1 3.9c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.9.1s-2.9 0-3.9-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.9s0-2.9.1-3.9C4.3 5.6 5.5 4.3 8.1 4.2c1-.1 1.3-.1 3.9-.1zM12 2.4c-2.6 0-3 0-4 .1-3.5.2-5.4 2.1-5.6 5.6-.1 1-.1 1.4-.1 4s0 3 .1 4c.2 3.5 2.1 5.4 5.6 5.6 1 .1 1.4.1 4 .1s3 0 4-.1c3.5-.2 5.4-2.1 5.6-5.6.1-1 .1-1.4.1-4s0-3-.1-4c-.2-3.5-2.1-5.4-5.6-5.6-1-.1-1.4-.1-4-.1z"/></svg>@kaitlin_alexis</a>
+        <a href="https://linktr.ee/kate_scott" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 14.6l-4.2 4.2-1.4-1.4 4.2-4.2H3v-2h6.2L5 7l1.4-1.4 4.2 4.2V3h2v6.8L16.8 5.6 18.2 7 14 11.2h6.2v2H14l4.2 4.2-1.4 1.4-4.2-4.2V22h-2v-7.4z"/></svg>All my links</a>
+      </div>
+    </div>
+    <div class="side">
+      <img src="img/hero.jpg" alt="" width="1280" height="1600" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; Kate Scott &middot; Content &amp; conversion strategist</span>
+    <span>collab.thekatescott@gmail.com</span>
+  </div>
+</footer>
+
+<script>
+// Jump links scroll on the page itself, so they also work when the site is shown inside another page.
+document.addEventListener('click', function(e){
+  var a = e.target.closest('a[href^="#"]'); if(!a) return;
+  var id = a.getAttribute('href').slice(1);
+  var el = id ? document.getElementById(id) : null;
+  if(!el && id !== 'top') return;
+  e.preventDefault();
+  (el || document.body).scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+});
+(function(){
+  var work = [
+    // Order here is the "All" order: highest-view videos first.
+    // feat:N marks the videos in the "Rebranded" tab, and N is their order there.
+    {t:"Duet dating app", cat:"ad", label:"Paid ad", v:"duet-ad", p:"p-duet", len:"0:15", badge:"8.8M views", feat:1},
+    {t:"Synergy Plastic Surgery", cat:"review", label:"Service review", v:"service-review", p:"p-service", len:"3:04", badge:"5.7M views", feat:3},
+    {t:"Hair extension demo", cat:"demo", label:"Face-to-face demo", v:"hair-demo", p:"p-hair", len:"0:48", badge:"5.2M views"},
+    {t:"GooGoo clip-in extensions", cat:"demo", label:"Product demo", v:"googoo-demo", p:"p-googoo", len:"2:51", feat:2},
+    {t:"Slo-Brew Coffee Scrub", cat:"vo demo", label:"Voiceover demo", v:"skin-voiceover", p:"p-skin", len:"0:46"},
+    {t:"AI coaching course", cat:"ad", label:"Product promotion", v:"product-promo", p:"p-promo", len:"2:18", feat:4},
+    {t:"JW PEI", cat:"demo", label:"Product showcase", v:"jwpei-bag", p:"p-jwpei", len:"0:17", feat:5},
+    {t:"Real Good Foods", cat:"ugc", label:"UGC ad", v:"dino-nuggets", p:"p-dino", len:"0:46", feat:6},
+    {t:"Oddjob", cat:"ugc ad", label:"UGC ad", v:"oddjob-ad", p:"p-oddjob", len:"0:39", feat:7},
+    {t:"Oddjob", cat:"ugc ad", label:"UGC ad", v:"oddjob-ad-2", p:"p-oddjob-2", len:"0:40", feat:8},
+    {t:"Jack & Georgia boutique", cat:"clip", label:"Storefront showcase", v:"boutique-clip", p:"p-boutique", len:"0:06"},
+    {t:"Bold Uniq", cat:"vo demo", label:"Voiceover demo", v:"purple-shampoo", p:"p-shampoo", len:"1:39"},
+    {t:"Boldplex Bond Restore", cat:"vo demo", label:"Voiceover demo", v:"mirror-review", p:"p-mirror", len:"1:23"},
+    {t:"Bondi Boost serums", cat:"vo demo", label:"Voiceover demo", v:"bondi-demo", p:"p-bondi", len:"0:48"},
+    {t:"Brand stand", cat:"vo demo", label:"Voiceover demo", v:"perfume-ad", p:"p-perfume", len:"0:38"},
+    {t:"Dossier perfume", cat:"ad", label:"Gifted ad", v:"dossier-clip", p:"p-dossier", len:"0:06"},
+    {t:"Bobbles and Lace Boutique", cat:"still", label:"Still photo", img:"hero", feat:9},
+    {t:"LACE Activewear", cat:"still", label:"Still photo", img:"still-dwell-1", feat:10},
+    {t:"LACE Activewear", cat:"still", label:"Still photo", img:"still-dwell-2", feat:11},
+    {t:"LACE Activewear", cat:"still", label:"Still photo", img:"still-dwell-3", feat:12},
+    {t:"The Vinoy", cat:"still", label:"Still photo", img:"still-vinoy-1", feat:13},
+    {t:"Moke America", cat:"still", label:"Still photo", img:"still-vinoy-3", feat:14},
+    {t:"Moke America", cat:"still", label:"Still photo", img:"still-vinoy-2", feat:15},
+    {t:"Synergy Plastic Surgery", cat:"still", label:"Still photo", img:"still-synergy", zoom:1, feat:16},
+    {t:"Bobbles and Lace Boutique", cat:"still", label:"Still photo", img:"still-boots", feat:17},
+    {t:"Well Played Yacht Charters", cat:"still", label:"Still photo", img:"still-yacht", whole:1, feat:18},
+    {t:"Dossier fragrance", cat:"still", label:"Still photo", img:"still-dossier"},
+    {t:"Versace fragrance", cat:"still", label:"Still photo", img:"still-versace"}
+  ];
+  var playIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg>';
+  var grid = document.getElementById('reels');
+  // The "Rebranded" set (feat:1) is shown by default.
+  grid.innerHTML = work.map(function(w){
+    var badge = w.badge ? '<span class="badge">'+w.badge+'</span>' : '';
+    var frame = w.img
+      ? '<img src="img/'+w.img+'.jpg" alt="'+w.t+'" loading="lazy"'+(w.whole?' class="whole"':w.zoom?' class="zoom"':'')+'>'
+      : '<img src="img/'+w.p+'.jpg" alt="" loading="lazy"><button class="play" type="button" data-v="'+w.v+'" aria-label="Play '+w.t+'"><span>'+playIcon+'</span><span class="len">'+w.len+'</span></button>';
+    return '<article class="reel'+(w.feat?'':' hide')+'" style="order:'+(w.feat||0)+'" data-cat="'+w.cat+'" data-featured="'+(w.feat||'')+'"><div class="frame">'+badge+frame+'</div><div class="cap"><b>'+w.label+'</b><span>'+w.t+'</span></div></article>';
+  }).join('');
+
+  // Swap the poster for a real player on tap, and pause any other video playing.
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.play'); if(!btn) return;
+    var frame = btn.parentNode;
+    var vid = document.createElement('video');
+    vid.src = 'v/'+btn.dataset.v+'.mp4';
+    vid.poster = frame.querySelector('img').src;
+    vid.controls = true; vid.playsInline = true; vid.autoplay = true;
+    frame.querySelectorAll('img,.play').forEach(function(n){ n.remove(); });
+    frame.appendChild(vid);
+    vid.play().catch(function(){});
+  });
+  document.addEventListener('play', function(e){
+    document.querySelectorAll('video').forEach(function(v){ if(v!==e.target) v.pause(); });
+  }, true);
+
+  var buttons = document.querySelectorAll('.filters button');
+  var current = 'featured';
+  function applyFilter(f){
+    if(!document.querySelector('.filters button[data-f="'+f+'"]')) f = 'featured';
+    current = f;
+    buttons.forEach(function(x){ x.setAttribute('aria-pressed', x.dataset.f===f ? 'true' : 'false'); });
+    grid.querySelectorAll('.reel').forEach(function(r){
+      var show = f==='all' || (f==='featured' ? !!r.dataset.featured : r.dataset.cat.split(' ').indexOf(f)>-1);
+      r.classList.toggle('hide', !show);
+      // Rebranded uses its own order; every other tab follows the list order.
+      r.style.order = f==='featured' ? r.dataset.featured : 0;
+    });
+    document.getElementById('empty').hidden = !!grid.querySelector('.reel:not(.hide)');
+    try{ sessionStorage.setItem('portfolioTab', f); }catch(e){}
+  }
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(){ applyFilter(b.dataset.f); });
+  });
+
+  // Keep the chosen tab when the page reloads or is updated.
+  function start(data){
+    var saved = data && data.tab;
+    if(!saved){ try{ saved = sessionStorage.getItem('portfolioTab'); }catch(e){} }
+    applyFilter(saved || 'featured');
+  }
+  window.claude?.hot?.snapshot?.(function(){ return {tab: current}; });
+  window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+})();
+</script>
+
+</body></html>
