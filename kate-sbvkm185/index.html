@@ -127,6 +127,18 @@ section.block{padding-block:clamp(72px,10vw,128px)}
 .reel .cap b{font-weight:600;font-size:15px;line-height:1.35}
 .reel .cap span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--stone)}
 .reel.hide{display:none}
+/* Phones: three cards per row instead of one. */
+@media (max-width:600px){
+  .reels{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 8px}
+  .reel{gap:6px}
+  .reel .frame{border-radius:8px}
+  .play span{width:34px;height:34px}
+  .play svg{width:12px;height:12px;margin-left:2px}
+  .play .len{right:6px;bottom:6px;font-size:10px}
+  .badge{left:6px;top:6px;font-size:8px;padding:3px 6px;letter-spacing:.04em}
+  .reel .cap b{font-size:12px;line-height:1.25}
+  .reel .cap span{font-size:9px;letter-spacing:.06em}
+}
 .empty{color:var(--stone);font-style:italic;padding-block:24px}
 
 /* Results */
